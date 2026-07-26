@@ -1,0 +1,9 @@
+a:2:{s:7:"current";a:8:{s:4:"date";a:2:{s:7:"created";i:1785069828;s:8:"modified";i:1785069923;}s:7:"creator";s:1:"r";s:4:"user";s:5:"rozka";s:11:"last_change";a:9:{s:4:"date";i:1785069923;s:2:"ip";s:10:"172.18.0.1";s:4:"type";s:1:"E";s:2:"id";s:4:"arch";s:4:"user";s:5:"rozka";s:3:"sum";s:0:"";s:5:"extra";s:0:"";s:10:"sizechange";i:7;s:4:"mode";s:4:"page";}s:11:"contributor";a:1:{s:5:"rozka";s:1:"r";}s:8:"relation";a:2:{s:10:"references";a:9:{s:10:"arch:audio";b:0;s:11:"arch:docker";b:1;s:18:"arch:filestructure";b:0;s:8:"arch:git";b:0;s:13:"arch:keyboard";b:0;s:20:"arch:passwordmanager";b:1;s:16:"arch:screensaver";b:0;s:8:"arch:ssh";b:0;s:16:"arch:vscodetheme";b:1;}s:10:"firstimage";s:0:"";}s:8:"internal";a:2:{s:5:"cache";b:1;s:3:"toc";b:1;}s:11:"description";a:1:{s:8:"abstract";s:151:"*  Audio Debugging
+	*  Docker
+	*  File structure
+	*  Git
+	*  Keyboard setup
+	*  Passwords & Sync
+	*  Custom Screensaver
+	*  SSH
+	*  VSCode Custom Theme";}}s:10:"persistent";a:5:{s:4:"date";a:2:{s:7:"created";i:1785069828;s:8:"modified";i:1785069923;}s:7:"creator";s:1:"r";s:4:"user";s:5:"rozka";s:11:"last_change";a:9:{s:4:"date";i:1785069923;s:2:"ip";s:10:"172.18.0.1";s:4:"type";s:1:"E";s:2:"id";s:4:"arch";s:4:"user";s:5:"rozka";s:3:"sum";s:0:"";s:5:"extra";s:0:"";s:10:"sizechange";i:7;s:4:"mode";s:4:"page";}s:11:"contributor";a:1:{s:5:"rozka";s:1:"r";}}}

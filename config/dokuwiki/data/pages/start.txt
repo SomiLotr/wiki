@@ -1,14 +1,7 @@
 uvodni stranka
 
 
-  * [[arch:docker|Docker]]
-  * [[arch:git|Git]]
-  * [[arch:audio|Audio Debugging]]
-  * [[arch:ssh|SSH]]
-  * [[arch:keyboard|Keyboard setup]]
-  * [[arch:vscodetheme|VSCode Custom Theme]]
-  * [[arch:screensaver|Custom Screensaver]]
-  * [[arch:filestructure|Navigation]]
-  * [[arch:passwordmanager|Passwords & Sync]]
-  * [[cooking:buncha|Bun Cha]]
-  * [[ctu:szz|Výcucy ze státnic]]
+  * [[arch|Arch]]
+  * [[cooking|Cooking]]
+  * [[ctu|ctu]]
+  * [[wiki|wiki's wiki]]

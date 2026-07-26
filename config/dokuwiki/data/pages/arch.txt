@@ -1,0 +1,11 @@
+  * [[arch:audio|Audio Debugging]]
+  * [[arch:docker|Docker]]
+  * [[arch:filestructure|File structure]]
+  * [[arch:git|Git]]
+  * [[arch:keyboard|Keyboard setup]]
+  * [[arch:passwordmanager|Passwords & Sync]]
+  * [[arch:screensaver|Custom Screensaver]]
+  * [[arch:ssh|SSH]]
+  * [[arch:vscodetheme|VSCode Custom Theme]]
+
+

@@ -6,3 +6,18 @@
 1785068763	172.18.0.1	E	start	rozka			24
 1785068833	172.18.0.1	E	start	rozka			0
 1785068854	172.18.0.1	E	start	rozka			-26
+1785069288	172.18.0.1	C	arch:passwordmanager	rozka	created		581
+1785069337	172.18.0.1	E	arch:passwordmanager	rozka			9
+1785069697	172.18.0.1	C	cooking:buncha	rozka	created		515
+1785069726	172.18.0.1	E	start	rozka			24
+1785069783	172.18.0.1	C	cooking	rozka	created		81
+1785069822	172.18.0.1	E	start	rozka			-327
+1785069828	172.18.0.1	C	arch	rozka	created		313
+1785069851	172.18.0.1	E	start	rozka			-20
+1785069856	172.18.0.1	C	ctu	rozka	created		35
+1785069923	172.18.0.1	E	arch	rozka			7
+1785069973	172.18.0.1	E	start	rozka			24
+1785070169	172.18.0.1	C	wiki	rozka	created		2915
+1785070525	172.18.0.1	C	arch:vscodetheme	rozka	created		1110
+1785070885	172.18.0.1	C	arch:docker	rozka	created		531
+1785071140	172.18.0.1	E	arch:passwordmanager	rozka			2

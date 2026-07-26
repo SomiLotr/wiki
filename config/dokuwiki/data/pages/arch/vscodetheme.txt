@@ -1,0 +1,39 @@
+some custom theme 
+
+
+=== to even set up a custom theme ===
+
+<code>
+custom-theme/
+├── themes/
+│   └── custom-theme.json
+├── package.json
+└── README.md
+</code>
+
+the actual code for theme is stored in ''custom-themes.json'', the package info (e.g. name, publisher, display name etc) is stored in ''package.json'' 
+
+=== packages requirements ===
+
+''sudo pacman -S nodejs npm''\\
+''sudo npm install -g yo generator code''\\
+''sudo npm i -g vsce''\\
+Once you have those packages and your theme ready, navigate to you ''custom-theme'' folder (see the tree above). Run ''vsce package''. This is gonna create //.vsix// file.  
+Now run ''code --install-extension <filename>.vsix''. 
+
+
+if you wanna use my theme, you can simply download that //.vsix// file and run it using ''code --install-extension <filename>.vsix''; you can find the preview in ''preview.png'' 
+
+
+----
+
+if you're using Windows, this is probably not gonna work for you, and I'm sorry for you. 
+
+----
+you can create your theme on themes.vscode.one, but the link syntax isn't supported by vsce or idk 
+
+
+
+----
+©SomiLotr, 2024
+

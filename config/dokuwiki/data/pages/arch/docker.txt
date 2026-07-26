@@ -1,0 +1,36 @@
+this wiki runs in docker rn. 
+
+<code bash> 
+# start
+docker-compose up -d
+# stop 
+docker-compose down 
+
+# stop without removing containers 
+docker-compose stop
+# then start again 
+docker-compose start
+</code>
+
+docker uses an image for the dokuwiki\\
+<code bash> 
+# pull newest images 
+docker-compose pull
+# recreate using new images 
+docker-compose up -d
+</code>
+
+
+
+
+
+
+
+
+==== installation ===== 
+<code bash> 
+sudo pacman -S docker docker-compose
+sudo systemctl enable --now docker
+sudo usermod -aG docker $USER
+newgrp docker
+</code>
