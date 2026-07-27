@@ -21,3 +21,7 @@
 1785070525	172.18.0.1	C	arch:vscodetheme	rozka	created		1110
 1785070885	172.18.0.1	C	arch:docker	rozka	created		531
 1785071140	172.18.0.1	E	arch:passwordmanager	rozka			2
+1785071587	172.18.0.1	E	start	rozka			39
+1785072205	172.18.0.1	C	sin:registrace	rozka	created		1678
+1785072241	172.18.0.1	E	sin:registrace	rozka			5
+1785072625	172.18.0.1	E	sin:registrace	rozka			354

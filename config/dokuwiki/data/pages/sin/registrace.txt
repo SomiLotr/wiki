@@ -1,0 +1,47 @@
+==== registrace.md ====
+----
+[[https://sinis.sin.cvut.cz/ar/adm_login/login.php|SINIS]]  
+[[https://wiki.sin.cvut.cz/verejne/sit/wi-fi|wiki – připojení zařízení]]
+[[https://wiki.sin.cvut.cz/verejne/sit/wi-fi/android|wiki – android]] 
+[[https://ist.cvut.cz/wp-content/uploads/2018/11/PR8-1999_Pravidla-pouzivani-site-CVUT-1.pdf|pravidla používání sítě full]]
+----
+
+zeptat se na ID (doklad totožnosti)\\  
+zkontrolovat údaje  \\
+zeptat se na číslo pokoje pro kontrolu\\
+**''uložit''**  
+
+''generovat prihlasku'', ''tisk prihlasky'' \\
+po overeni totoznosti a podpisani prihlasky **kliknes aktivovat**\\
+v mezičase říkat pravidla
+
+jaky chce clenstvi - internet, posilka   ("membership")  \\
+ma **15 dni na zaplaceni**, informace by mel mit v mailu   ("to make the payment")\\
+kdyz posilka - jakou kartickou si bude pipat ("use to scan"), reader1, nacist, pridat poznamku, ''save''  \\
+info o posilce - je doporuceno nechodte tam sami
+
+zanechte posilovnu alespon v takovem stavu, v jakem byla kdyz jste do ni prisli  \\
+"when leaving please pleave the gym in at least the same condition as it was when you arrived"  
+
+prihlaska podepsana, dostane papir se zakladnimi informacemi  
+
+chceš pčidat zařízení do sítě? budeš tu využívat i jiné zařízení než to, přes které ses registroval? ("other devices than the one you registered with?"), zjistit MAC adresu, přidat description, typ – wifi nebo ethernet? 
+
+je to **akademická síť**, má svoje pravidla: 
+  - nestahovat ani nenahrávat ilegální obsah (hlavně s využitím peer-to-peer protokolu, jako jsou torrenty) (např dětský porno),
+  - nevyužívat pro komerční účely (tzn nehostovat vlastní SROčko),
+  - nesdílet hotspotem.
+
+nejake dotazy?  
+
+--------
+
+win **''ipconfig/all''** Physical Address  \\
+...alternativne **''getmac''** v powershellu  \\
+linux: **''ip link''**, **''ip addr''**: za ''link/ether''  \\
+mac: **''ifconfig''**: ''en0'' byva wifi
+
+
+----
+nefunguje ''Sincoolka'' wifi? zkus ''Sincoolka 5G''. a vice versa
+----

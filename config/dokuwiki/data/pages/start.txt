@@ -5,3 +5,4 @@ uvodni stranka
   * [[cooking|Cooking]]
   * [[ctu|ctu]]
   * [[wiki|wiki's wiki]]
+  * [[sin:registrace| SIN registrace]]
